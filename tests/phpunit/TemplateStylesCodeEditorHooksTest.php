@@ -1,5 +1,6 @@
 <?php
 
+use MediaWiki\Config\HashConfig;
 use MediaWiki\Extension\TemplateStyles\CodeEditorHooks;
 use MediaWiki\Title\Title;
 
